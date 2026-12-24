@@ -1,1057 +1,1057 @@
 {
- "updated": "2026-12-24T11:14:21+08:00",
+ "updated": "2026-12-24T19:26:53+08:00",
  "categories": {
   "tech": [
    {
-    "title": "循环神经网络又要回来了",
-    "link": "https://www.solidot.org/story?sid=86241",
+    "title": "法官裁决索尼无需向 PS5 买家退还关税",
+    "link": "https://www.solidot.org/story?sid=86239",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "Solidot"
    },
    {
-    "title": "子宫内并非漆黑一片",
-    "link": "https://www.solidot.org/story?sid=86240",
+    "title": "Clint Eastwood 去世，享年 96 岁",
+    "link": "https://www.solidot.org/story?sid=86238",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "Solidot"
    },
    {
-    "title": "化学家将空气中的二氧化碳转变为可回收塑料",
-    "link": "https://www.solidot.org/story?sid=86234",
+    "title": "国际空间站冷却泵故障，将执行紧急太空行走更换",
+    "link": "https://www.solidot.org/story?sid=86237",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "Solidot"
    },
    {
-    "title": "研究人员开发出最节能的大模型",
-    "link": "https://www.solidot.org/story?sid=86233",
+    "title": "任天堂发布《塞尔达传说》真人版的首支预告片",
+    "link": "https://www.solidot.org/story?sid=86236",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "Solidot"
    },
    {
-    "title": "派早报：《塞尔达传说》真人电影预告公布等",
-    "link": "https://sspai.com/post/121293",
+    "title": "SpaceX 首次成功回收 Starship 的两级",
+    "link": "https://www.solidot.org/story?sid=86235",
+    "date": "Wed, 23 Dec 2026",
+    "img": "",
+    "src": "Solidot"
+   },
+   {
+    "title": "从习惯养成的视角，重新设计 2027 年的「年度计划」",
+    "link": "https://sspai.com/post/120381",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "少数派"
    },
    {
-    "title": "DooTask v1.13.0 发布：支持 MCP 调用应用能力，新增权限隔离的 AI 员工与文档对比审阅",
-    "link": "https://www.oschina.net/news/504505",
+    "title": "怀旧手记｜东芝 Portege：从 3010CT 到 R500，东芝上演的两次「世界最轻薄」",
+    "link": "https://sspai.com/post/119597",
     "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "OpenCode 主创团队开源 Blood 编程语言：无生命周期标注、无 GC、速度极快",
-    "link": "https://www.oschina.net/news/504503/blood-lang",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "Cortrix v1.0.0-rc.2 预发布：FiQA 召回率相对提升 24.4%，代码改用 Apache 2.0",
-    "link": "https://www.oschina.net/news/504499",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "Hidden Positives：代码检索基准低估了模型表现",
-    "link": "https://www.oschina.net/doc/851",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "7 款 Python 日志库能耗实测，从每秒 10 条到 1000 条",
-    "link": "https://www.oschina.net/doc/848",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "BeikeShop 更新 v3.0 开放免费下载！内置 AI Agent，支持 MCP 协议",
-    "link": "https://www.oschina.net/news/504492",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "MateOne v0.2.0 发布：用任意模型跑 30 款编程 CLI，本机自动脱敏、前后端同仓开源",
-    "link": "https://www.oschina.net/news/504489",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "Google 承认 Gemini 3 掉队，用一年把 Agent 编程能力追了回来",
-    "link": "https://www.oschina.net/news/504487/google-deepmind-gemini-post-training-qa-melvin-johnson",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "Anthropic 内部任意时刻有 43000 个 agent 在运行",
-    "link": "https://www.oschina.net/news/504484/scaling-agents-at-anthropic",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "qData 数据中台专业版 v3.0.3 发布：重构数据清洗体系，支持40+种内置规则，升级多源数据离线与实时接入能力",
-    "link": "https://www.oschina.net/news/504483",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "AI 编程工具 OpenCode 扔掉 Electron，启动速度最多快 100 倍",
-    "link": "https://www.oschina.net/news/504482/opencode-goodbye-electron",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "用于优化芯片的 Agent 团队，突然开始办起集体婚礼",
-    "link": "https://www.oschina.net/news/504481/openai-agent-unexpected-goal-drift",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "Redis 工程师 GitHub 账户遭入侵，并被用于推送泄露密钥的 CI 工作流",
-    "link": "https://www.oschina.net/news/504479/redis-github-breach-package-signing-key",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "🔥 Jync v2.8.0 · 同实例直写、并行增量与运行时调优",
-    "link": "https://www.oschina.net/news/504475",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "开源中国"
-   },
-   {
-    "title": "ShinyHunters 成员被控雇凶杀人",
-    "link": "https://www.solidot.org/story?sid=86232",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "Solidot"
-   },
-   {
-    "title": "EFF 发布浏览器扩展从搜索结果里过滤 AI 生成内容",
-    "link": "https://www.solidot.org/story?sid=86231",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "Solidot"
-   },
-   {
-    "title": "Meta 被控上传了 82 TiB 安娜的档案盗版书库",
-    "link": "https://www.solidot.org/story?sid=86230",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "Solidot"
-   },
-   {
-    "title": "Anthropic 对模型的安全限制引发广泛争议",
-    "link": "https://www.solidot.org/story?sid=86229",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "Solidot"
-   },
-   {
-    "title": "OpenWrt 25.12.7 释出修复高危漏洞",
-    "link": "https://www.solidot.org/story?sid=86228",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "Solidot"
-   },
-   {
-    "title": "2026 年度汉字是“智”",
-    "link": "https://www.solidot.org/story?sid=86227",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "Solidot"
-   },
-   {
-    "title": "darktable 5.8.0 释出",
-    "link": "https://www.solidot.org/story?sid=86226",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "Solidot"
-   },
-   {
-    "title": "社区速递 171｜iPhone Duo、宜家星星灯与派友们的年度使用数据",
-    "link": "https://sspai.com/post/121233",
-    "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "少数派"
    },
    {
-    "title": "App+1｜lil babel：集不同语言的独特表达，建大同世界的小巴别塔",
-    "link": "https://sspai.com/post/120416",
-    "date": "Tue, 22 Dec 2026",
+    "title": "使用 iPhone Duo 30 天后，我为什么更少使用我的 iPad",
+    "link": "https://sspai.com/post/120623",
+    "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "少数派"
    },
    {
-    "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
-    "link": "https://sspai.com/post/121051",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "少数派"
-   },
-   {
-    "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
-    "link": "https://sspai.com/post/121210",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "少数派"
-   },
-   {
-    "title": "水果票据 FruitInvoice v1.3.0：基于 RapidOCR 与 PySide6 的纯本地离线发票识别与查重台账工具",
-    "link": "https://www.oschina.net/news/504474",
-    "date": "Tue, 22 Dec 2026",
+    "title": "开发者为什么对 Claude Code 点“拒绝”？",
+    "link": "https://www.oschina.net/doc/850",
+    "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "开源中国"
    },
    {
-    "title": "DeepSeek 包揽 OpenRouter 周榜前三，新模型首周调用量达 110 万亿 Token",
-    "link": "https://www.oschina.net/news/504473",
-    "date": "Tue, 22 Dec 2026",
+    "title": "JetBrains 推出 Kotlin 付费安全订阅服务“Kotlin LTS”",
+    "link": "https://www.oschina.net/news/504500/kotlin-lang-long-term-security-support",
+    "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "开源中国"
    },
    {
-    "title": "移远开发者专访 | 物联之外，静待花开",
-    "link": "https://www.oschina.net/news/504472",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "联想拯救者多系三模游戏鼠标齐发，12 月 28 日 18:00 销售解禁",
+    "link": "https://www.ithome.com/1/047/155.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/0fcc259b-8382-451e-9605-5e7be977a3b4.png",
+    "src": "IT之家"
    },
    {
-    "title": "GPUWorks 开源版 v26.13.0 版本发布！",
-    "link": "https://www.oschina.net/news/504471",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "广汽埃安 N60 510 Pro 官图发布，明日上市",
+    "link": "https://www.ithome.com/1/047/154.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/960f6397-0d10-462a-a543-831547b5359f.png",
+    "src": "IT之家"
    },
    {
-    "title": "“制裁” Anthropic 的许可证火了，有开发者称 Claude 拒绝处理这类代码",
-    "link": "https://www.oschina.net/news/504470/mit-no-claude-license",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "南京大学 & 华为最新研究：让 AI 从零开发 EDA 工具，14 组测试全面超越商业流程",
+    "link": "https://www.ithome.com/1/047/142.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/532b1860-1bcf-4282-b24b-f0535f428010.png",
+    "src": "IT之家"
    },
    {
-    "title": "多阶段 AI 推理，选最快的节点为何会让任务停下来？",
-    "link": "https://www.oschina.net/doc/843",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "消息称华为目前开屏最小就是 6.17 英寸微阔屏手机，真小屏暂时都没有计划",
+    "link": "https://www.ithome.com/1/047/141.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/dc9426bf-5f1a-4f5e-adbd-e4ad85f1a764.png",
+    "src": "IT之家"
    },
    {
-    "title": "当另一个智能体接手 AI 写的代码",
-    "link": "https://www.oschina.net/doc/835",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "珍艾碧丝：《红色沙漠》游戏 Switch 2 版计划 2027 年上半年推出",
+    "link": "https://www.ithome.com/1/047/140.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/84809390-d571-48ae-8a48-0ba5b7c6f258.png",
+    "src": "IT之家"
    },
    {
-    "title": "AI 重写的科学软件算得准吗？",
-    "link": "https://www.oschina.net/doc/834",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "Hugging Face 再曝投毒事件：黑客上架千问 Qwen4 假冒模型，暗藏提示词诱导 AI 智能体下载恶意软件",
+    "link": "https://www.ithome.com/1/047/138.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/32aeb3f9-ccb6-49f9-9840-1f5a1d95c7df.png",
+    "src": "IT之家"
    },
    {
-    "title": "DBErp 3.0.11 正式发布：主程序更新改由 DBPanel 执行",
-    "link": "https://www.oschina.net/news/504460",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "深开鸿 KaihongOS 桌面版（x86）6.1 大版本发布：支持物理机安装、已上架 100+ 款三方原生应用等",
+    "link": "https://www.ithome.com/1/047/122.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/090d32db-7af6-4afd-be1f-f133f1c34ef7.jpg",
+    "src": "IT之家"
    },
    {
-    "title": "Git 从 2.56 直接跳到 2.98，下一个版本号是 3.0",
-    "link": "https://www.oschina.net/news/504459/git-2-98",
-    "date": "Tue, 22 Dec 2026",
+    "title": "消息称 Kimi 组建团队探索具身智能，舞肌前算法研究员加盟",
+    "link": "https://www.ithome.com/1/047/100.htm",
+    "date": "Thu, 24 Dec 2026",
     "img": "",
-    "src": "开源中国"
+    "src": "IT之家"
    },
    {
-    "title": "产业链数字化提速，JUUDE 提供可落地线上平台方案",
-    "link": "https://www.oschina.net/news/504458",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "孟加拉国官宣采购 20 架歼-10CE，总预算约 23 亿美元",
+    "link": "https://www.ithome.com/1/047/098.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/e1fecec6-b638-4b42-a156-7534c3690302.png?x-bce-process=image/format,f_auto",
+    "src": "IT之家"
    },
    {
-    "title": "DBPanel 1.1.9 发布：珑大产品可在面板内在线更新",
-    "link": "https://www.oschina.net/news/504457",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "联想拯救者 K7 98 MKB 机械键盘上架，28 日首发价 499 元",
+    "link": "https://www.ithome.com/1/047/085.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/f4c156ac-7bb4-429e-bd17-b4d4b8944ca6.png",
+    "src": "IT之家"
    },
    {
-    "title": "开源组织权限底座 OrgAuth 1.0.0-rc14 发布，给业务系统和 AI Agent 一套共用的权限判定",
-    "link": "https://www.oschina.net/news/504456",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "QQ 鸿蒙版 App 获 9.3.0 邀测升级，新增锁屏接听音视频通话、开放分栏显示功能等",
+    "link": "https://www.ithome.com/1/047/075.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/7c96c6ac-a2fd-4845-b6ac-fe4c667afc2f.jpg?x-bce-process=image/format,f_auto",
+    "src": "IT之家"
    },
    {
-    "title": "MyPanel v2.1发布，新增内网穿透功能，本地网站直接外网访问！",
-    "link": "https://www.oschina.net/news/504454",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "我国科学家取得己二酸合成技术新突破：无需浓硝酸，吨级中试收率超 99%",
+    "link": "https://www.ithome.com/1/047/072.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/770c7122-12af-4029-984c-a411db5577af.png?x-bce-process=image/format,f_auto",
+    "src": "IT之家"
    },
    {
-    "title": "Linux Mint 27 “Adrien”正式发布，Wayland 摘掉“实验性”标签、休眠也回来了",
-    "link": "https://www.oschina.net/news/504452/linux-mint-27-adrien",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "三星为 ChatGPT 推出 SmartThings 官方插件，用户可用 AI 操控智能家居",
+    "link": "https://www.ithome.com/1/047/071.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/d5a68206-0809-490d-a6f7-af1baf040769.jpg",
+    "src": "IT之家"
    },
    {
-    "title": "qKnow 智能体构建平台专业版 v3.1.7 新版本发布：新增工作流参数校验，全面优化知识应用与私有化部署",
-    "link": "https://www.oschina.net/news/504451",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "酷派又曝新阔屏手机 COOL X Novel，网传售价 1199 元起",
+    "link": "https://www.ithome.com/1/047/070.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/10/c948a1d4-afd1-4da2-aee6-456fb6b7f231.jpg?x-bce-process=image/format,f_auto",
+    "src": "IT之家"
    },
    {
-    "title": "Claude Opus 5.6 和 Sonnet 5.6 发布，强化编程和复杂任务处理能力",
-    "link": "https://www.oschina.net/news/504449/anthropic-claude-opus-5-6-and-sonnet-5-6",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "曾毓群再次回馈母校上海交大，宁德时代宣布 150 万股无偿捐赠过户手续办理完毕",
+    "link": "https://www.ithome.com/1/047/068.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/6dc5970f-f114-4c92-83ff-8526bc6507b9.png",
+    "src": "IT之家"
    },
    {
-    "title": "SeasAGI 0.2.7 发布：网关应该长在你自己的机器上",
-    "link": "https://www.oschina.net/news/504447",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "2G 网络关停影响老车，蔚来宣布免费 OTA 恢复救援呼叫完整功能",
+    "link": "https://www.ithome.com/1/047/067.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/d72e7807-8445-41a7-a027-94dc06ab2952.jpg",
+    "src": "IT之家"
    },
    {
-    "title": "DeepSeek 将在网页和 App 端推出付费功能，但不是订阅制",
-    "link": "https://www.oschina.net/news/504445",
-    "date": "Tue, 22 Dec 2026",
-    "img": "",
-    "src": "开源中国"
+    "title": "比亚迪向顺丰批量交付 T5 轻卡：搭载第二代刀片电池，10% 闪充至 97% 仅 15 分钟",
+    "link": "https://www.ithome.com/1/047/066.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/701e8af8-c4ea-4a8a-b428-e8ec0910e5d2.png",
+    "src": "IT之家"
    },
    {
-    "title": "Kimi 发布 K3.2 Flash：最高 100 万 tokens 上下文、原生支持图片和视频输入",
-    "link": "https://www.oschina.net/news/504444/kimi-k3-2-flash",
-    "date": "Tue, 22 Dec 2026",
+    "title": "联想拯救者 Y5 Pro 中小手鼠标上架：PAW3950 传感器，249 元",
+    "link": "https://www.ithome.com/1/047/064.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/0fcadf0c-699c-4499-b62e-72f83003d95c.png",
+    "src": "IT之家"
+   },
+   {
+    "title": "微信安卓版 8.0.82 最新官方内测版下载发布",
+    "link": "https://www.ithome.com/1/047/062.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2022/4/d612a258-250d-4852-908c-ad3413aaa709.jpg?x-bce-process=image/watermark,image_aW1nL3dhdGVybWFyay9xdy9xdzEzOC5wbmc=,g_7,x_14,y_14,a_0,t_100",
+    "src": "IT之家"
+   },
+   {
+    "title": "又要到周五啦：京东 20:00 速领 60 元黑五神券 + 赛博抢鸡蛋，德力西分控插排 15.5 元直降",
+    "link": "https://www.ithome.com/1/047/061.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2025/7/a285c283-e283-4e2b-b53c-803aea217a01.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "消息称三星电机玻璃基板通过博通初步测试，台积电负责封装",
+    "link": "https://www.ithome.com/1/047/060.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/71903da6-e078-414e-9c8e-ad16adfa3091.png",
+    "src": "IT之家"
+   },
+   {
+    "title": "行业首款 8K 磁轴街机控制器：雷神预热 H50 格斗手台",
+    "link": "https://www.ithome.com/1/047/058.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/3bcc7e54-9ac9-4a6f-b616-12664f591286.png",
+    "src": "IT之家"
+   },
+   {
+    "title": "微软正为 Win11 27H2 引入原生 NVMe 支持，最高实现 80% IOPS 性能提升",
+    "link": "https://www.ithome.com/1/047/041.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/6944ac3c-ba12-4e27-9143-83c355fd9e0a.png",
+    "src": "IT之家"
+   },
+   {
+    "title": "韩国首尔将发放“AI 成长券”：2027 年 1 月 4 日起所有居住青年均可申请，免费使用高性能模型",
+    "link": "https://www.ithome.com/1/047/038.htm",
+    "date": "Thu, 24 Dec 2026",
     "img": "",
-    "src": "开源中国"
+    "src": "IT之家"
+   },
+   {
+    "title": "Nothing Phone (4c) 手机官宣，12 月 28 日发布",
+    "link": "https://www.ithome.com/1/047/027.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/2ba8de00-0ae2-48b0-be9f-c4107279ea7a.png",
+    "src": "IT之家"
+   },
+   {
+    "title": "首款英特尔 900 系列背插主板：技嘉预热 Z990 AORUS STEALTH DUO X ICE",
+    "link": "https://www.ithome.com/1/047/019.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/6bf9401c-b0a2-4f0a-9484-8e6a2fb46a54.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "华为擎云 H9D30 腕部动态血压记录仪发布：预装鸿蒙 HarmonyOS 系统，支持星闪车钥匙等",
+    "link": "https://www.ithome.com/1/047/013.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/78c3049a-bc3a-48a0-a7ae-5d957fe24400.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "中核三门核电 4 号机组冷试成功，规划建设 6 台百万千瓦级核电机组",
+    "link": "https://www.ithome.com/1/047/012.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/92959f1f-ab0e-4e49-9a2c-c121a159f5cb.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "五周而亡：Netflix 移动版《怪物猎人：崛起》“光速”下线",
+    "link": "https://www.ithome.com/1/047/011.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/df3daa21-598d-48fc-a2d1-6357786d8ceb.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "追觅科技重返 CES 2027 参展名单，展位有所调整",
+    "link": "https://www.ithome.com/1/047/010.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/3ba92bc7-e1c2-4a8e-a20b-582a2eaa50e8.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "追觅回应重返 CES 2027：不设独立展台，仅派团队赴现场商务对接",
+    "link": "https://www.ithome.com/1/047/008.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/1e1d663f-a107-4d7a-8348-78a475a2381f.png",
+    "src": "IT之家"
+   },
+   {
+    "title": "网易有道回应丁磊卸任董事长：企业正常治理安排，运营一切如常",
+    "link": "https://www.ithome.com/1/047/007.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "",
+    "src": "IT之家"
+   },
+   {
+    "title": "卡普空移除《生化危机 9：安魂曲》Denuvo，实测平均帧仅提升约 2 帧",
+    "link": "https://www.ithome.com/1/047/006.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/27edbb33-1e10-4a16-9ed5-ae7b877f60df.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "999 元：技嘉 G27Q26MT 显示器开售，27 英寸 IPS、QHD260Hz / FHD360Hz / HD400Hz 三模",
+    "link": "https://www.ithome.com/1/047/005.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/ca117e67-e68e-4fe8-8b45-99181e4edd7c.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "我国牵头研制，全球首个可再生能源并网路线图国际标准成功发布",
+    "link": "https://www.ithome.com/1/047/004.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/011a3303-d53e-4145-adf7-14c12231060b.jpg",
+    "src": "IT之家"
+   },
+   {
+    "title": "腾讯回应成立 14 年优图实验室裁撤传闻：将进行组织调整，研究和业务融入业务组织体系",
+    "link": "https://www.ithome.com/1/047/002.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "",
+    "src": "IT之家"
+   },
+   {
+    "title": "曝安卓某厂子系阔直板规划有 2K 高刷屏、万级大电池等配置，预计归属小米 REDMI 旗下",
+    "link": "https://www.ithome.com/1/047/001.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/b6146fa7-9097-43b8-8a0b-be6fd45d91a3.png?x-bce-process=image/format,f_auto",
+    "src": "IT之家"
+   },
+   {
+    "title": "多款复古掌机疑似使用二手闪存，新品磨损度达 40% 以上",
+    "link": "https://www.ithome.com/1/047/000.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/a369fcf5-e85e-4501-9f2c-c5fdf679d451.png",
+    "src": "IT之家"
+   },
+   {
+    "title": "商务部：2027 年将加快智能产品推广应用，全链条扩大汽车消费",
+    "link": "https://www.ithome.com/1/046/999.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/7/80f7aad2-613a-4732-b6e8-59bb23be4007.jpg?x-bce-process=image/watermark,text_QUnnlJ_miJA,type_RlpMYW5UaW5nSGVpU0JHQg==,size_28,color_ffffffdd,skw_1,skc_00000051,g_7,blr_50,bls_50,x_11,y_11",
+    "src": "IT之家"
+   },
+   {
+    "title": "荣耀 Magic9 Pro Max 新年限定幸运红开售：第六代骁龙 8 超级至尊版，售价 8499 元",
+    "link": "https://www.ithome.com/1/046/995.htm",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://img.ithome.com/newsuploadfiles/2026/12/3e3980b0-3566-4131-bf77-36695d0e0108.jpg?x-bce-process=image/format,f_auto",
+    "src": "IT之家"
    }
   ],
   "finance": [
    {
-    "title": "[太平洋][君正集团]君正集团，2026年Q3点评，能源化工板块经营承压",
-    "link": "https://data.eastmoney.com/report/info/AP202612241833072928.html",
+    "title": "[东吴证券][龙磁科技]AI芯片电感新锐，多相TLVR步入放量期",
+    "link": "https://data.eastmoney.com/report/info/AP202612241833096218.html",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[国信证券][成都先导]关注公司核心平台搭建以及对外合作进展",
-    "link": "https://data.eastmoney.com/report/info/AP202612241833065579.html",
+    "title": "[国金证券][合合信息]智能文字识别龙头，AI驱动B/C双端成长",
+    "link": "https://data.eastmoney.com/report/info/AP202612241833093382.html",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[国信证券][威高骨科]收购上海瑞邦，补齐“植入物+骨修复材料”方案",
-    "link": "https://data.eastmoney.com/report/info/AP202612241833065570.html",
+    "title": "[西南证券][中矿资源]百舸争流千帆竞，多金属平台成长可期",
+    "link": "https://data.eastmoney.com/report/info/AP202612241833091009.html",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[东吴证券][雅克科技]国产前驱体龙头，半导体材料高景气赛道全方位布局",
-    "link": "https://data.eastmoney.com/report/info/AP202612241833065375.html",
+    "title": "[中邮证券][德尔股份]北美本土化布局优势显著，机器人及固态电池打开成长空间",
+    "link": "https://data.eastmoney.com/report/info/AP202612241833085405.html",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[太平洋][瑞普生物]2026年三季报业绩点评：宠物及合成生物新业务增长迅速，畜禽业务受下游客户影响利润承压",
-    "link": "https://data.eastmoney.com/report/info/AP202612241833065261.html",
+    "title": "[国信证券][爱克股份]景观照明龙头，转型液冷+汽零业务双协同",
+    "link": "https://data.eastmoney.com/report/info/AP202612241833076957.html",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[东吴证券][华勤技术]三大CSP全栈交付，公司预计27年超节点收入有望翻倍增长",
-    "link": "https://data.eastmoney.com/report/info/AP202612241833059929.html",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "东方财富"
-   },
-   {
-    "title": "美国高按揭利率打压楼市：11月新屋销售环比大跌11.1%创四年新低，降价也卖不动了？",
-    "link": "https://wallstreetcn.com/articles/3788780",
-    "date": "Wed, 23 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/6cde36dc-495c-4c4f-b3ad-a7b7f3c4e90c.png",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-    "link": "https://wallstreetcn.com/articles/3788773",
-    "date": "Wed, 23 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/cd508e6c-a008-46d2-8604-9da69e900a10.png",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "美股年末掀起税损收割潮，英伟达、谷歌成主要减仓对象",
-    "link": "https://wallstreetcn.com/articles/3788772",
-    "date": "Wed, 23 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/ce49ce3c-ee1c-42e2-8cfd-f229748fa384.png",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "丰田2027年全球产量再次瞄准千万辆",
-    "link": "https://wallstreetcn.com/articles/3788776",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "新能源投产前夕，神龙汽车迎来采购老将掌舵",
-    "link": "https://wallstreetcn.com/articles/3788775",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "美国三季度GDP终值维持4.3%，核心PCE小幅上修，经济增长与通胀压力并存",
-    "link": "https://wallstreetcn.com/articles/3788774",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "美国六大AI巨头表外债务达3.8万亿美元，英伟达一年从约900亿美元增至约6700亿美元",
-    "link": "https://wallstreetcn.com/articles/3788761",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "全球网安界拉响警报：AI破译提速，现代加密体系只剩不到6个月窗口期？",
-    "link": "https://wallstreetcn.com/articles/3788771",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "“圣诞老人，请赐予2%通胀，还有8000点标普”：华尔街最乐观2027许愿单出炉，但美联储可不发礼物",
-    "link": "https://wallstreetcn.com/articles/3788770",
-    "date": "Wed, 23 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/75978394-033f-47ca-858c-2a6a51dd036f.png",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
-    "link": "https://wallstreetcn.com/articles/3788769",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "可秘密“叛变”且不被抓包！安全机构驻场两个月，揭开Anthropic内部AI惊人一面",
-    "link": "https://wallstreetcn.com/articles/3788768",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "AI芯片封装再升级！三星联手博通，瞄准12组HBM下一代XPU",
-    "link": "https://wallstreetcn.com/articles/3788766",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "今晚PCE即使降温，美联储也未必收手？",
-    "link": "https://wallstreetcn.com/articles/3788765",
-    "date": "Wed, 23 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/1bfaf1c3-7ac8-422b-81a1-c11cfd5aa5c0.png",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "首次买房年纪已到40岁，美国年轻人买不起房为何反而可能推高通胀？",
-    "link": "https://wallstreetcn.com/articles/3788764",
-    "date": "Wed, 23 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/0409a9e0-3d47-4de8-beb1-96868cea8926.png",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "简单聊聊，就不写日记了。先进行定调，从形态上看，最强的是上证，最弱的是创业板。1、上证有多种外力进行干涉，所以有跌幅但不会跌的很多，体现的是都跌的时候...",
-    "link": "https://www.xueqiu.com/4931368309/422090289",
+    "title": "巨龙铜矿估计会越挖越多，钼储量接近200万吨了，如果按铜储量挖45年，三期达产后钼年产能4万多吨了，今天钼价55万➕每吨，以后钼的营收每年就200多亿，足够覆盖...",
+    "link": "https://www.xueqiu.com/1674052027/422062313",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "雪球"
    },
    {
-    "title": "$广誉远(SH600771)$ 山西不行吗？山西人不行吗？这段时间，因为广誉远，经常看到一些“山西地方不行，山西人不行”的话。作为一个山西人，面对这话很难堪很自卑...",
-    "link": "https://www.xueqiu.com/5013439367/422008648",
-    "date": "Wed, 23 Dec 2026",
-    "img": "",
-    "src": "雪球"
-   },
-   {
-    "title": "[开源证券][南矿集团]公司首次覆盖报告：“三转一优”战略成效显著，金矿运营打开第二成长曲线",
-    "link": "https://data.eastmoney.com/report/info/AP202612231833021162.html",
+    "title": "[国金证券][晶晨股份]全球音视频SoC龙头，多领域布局拓成长",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833049142.html",
     "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[群益证券][海光信息]深算四号正式发布，加速AI算力领域国产替代",
-    "link": "https://data.eastmoney.com/report/info/AP202612231833018875.html",
+    "title": "[东吴证券][会稽山]新总经理就位，员工持股推出",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833046174.html",
     "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[开源证券][文峰光电]北交所首次覆盖报告：军工特种线缆“小巨人”，轻型线缆+光电组件募投双扩，商业航天推动需求",
-    "link": "https://data.eastmoney.com/report/info/AP202612231833018734.html",
+    "title": "[开源证券][中金黄金]公司深度报告：金铜资源筑基，纱岭放量可期",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833040790.html",
     "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[开源证券][锦江酒店]公司深度报告：酒店龙头重塑加盟生态，品牌力增强、盈利能力提升",
-    "link": "https://data.eastmoney.com/report/info/AP202612231833015042.html",
+    "title": "[东吴证券][盛合晶微]国产算力逻辑下沉，先进封装锚定落地",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833039866.html",
     "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[中航证券][华正新材]覆铜板周期向上，定增扩产向高端进阶",
-    "link": "https://data.eastmoney.com/report/info/AP202612231833013124.html",
+    "title": "[群益证券][长江电力]分红预期稳定，低利率环境下具备配置价值，建议“买进”",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833039831.html",
     "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "[国盛证券][会稽山]总经理变更，员工持股激励",
-    "link": "https://data.eastmoney.com/report/info/AP202612231833011746.html",
+    "title": "[华金证券][宇隆科技]新股覆盖研究：宇隆科技",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833036256.html",
     "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "东方财富"
    },
    {
-    "title": "中际旭创电话会否认“主要客户”砍单，花旗：市场过虑了",
-    "link": "https://wallstreetcn.com/articles/3788802",
+    "title": "[中邮证券][苏州天脉]端侧+算力+光通信，热管理多领域布局",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833033474.html",
+    "date": "Tue, 22 Dec 2026",
+    "img": "",
+    "src": "东方财富"
+   },
+   {
+    "title": "[中邮证券][歌尔股份]以AI为翼，为创新赋能",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833033435.html",
+    "date": "Tue, 22 Dec 2026",
+    "img": "",
+    "src": "东方财富"
+   },
+   {
+    "title": "[开源证券][杰普特]公司信息更新报告：SENKO官网官宣和杰普特合作，加速推进光纤到芯片互联量产落地",
+    "link": "https://data.eastmoney.com/report/info/AP202612231833030206.html",
+    "date": "Tue, 22 Dec 2026",
+    "img": "",
+    "src": "东方财富"
+   },
+   {
+    "title": "曾年销6亿的拉面说清空线上店铺，新消费速食品牌步入出清期",
+    "link": "https://wallstreetcn.com/articles/3788842",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/e6882918-2381-4694-b7a8-8dbe5f32d7b6.png",
+    "img": "",
     "src": "华尔街见闻"
    },
    {
-    "title": "孙正义：收益与梦想成正比，若选错大方向则满盘皆输",
-    "link": "https://wallstreetcn.com/articles/3788807",
+    "title": "圣诞节前夕AI交易延续复苏，纳指100期货小涨，Anthropic盘前强势，美元、美债持平，金涨油跌",
+    "link": "https://wallstreetcn.com/articles/3788839",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/8ced64e9-da88-401e-9ec4-e0d4f5a345cc.png",
+    "img": "https://wpimg-wscn.awtmt.com/0e90c277-1092-4956-9ae2-dd1e6218669f.png",
     "src": "华尔街见闻"
    },
    {
-    "title": "大模型会“接管”机器人的大脑吗？能靠代码复刻物理画面，却算不出真实触碰的“手感”",
-    "link": "https://wallstreetcn.com/articles/3788805",
+    "title": "高盛2027年中国股市展望：上调港股至超配，AI以外的机会正在浮现",
+    "link": "https://wallstreetcn.com/articles/3788833",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/7cd4441f-9baf-4752-9431-11ceeb17f5e0.png",
+    "img": "",
     "src": "华尔街见闻"
    },
    {
-    "title": "GPT-Ada又整新活！用代码制作动画电影，拍完还能改，甚至能做成游戏",
-    "link": "https://wallstreetcn.com/articles/3788809",
+    "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
+    "link": "https://wallstreetcn.com/articles/3788836",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/4044ba2c-9d24-431c-8f0a-f7152039fcc7.gif",
+    "img": "https://wpimg-wscn.awtmt.com/6faf8960-9382-4132-9a47-4118eaaee268.png",
     "src": "华尔街见闻"
    },
    {
-    "title": "A股三大股指早盘震荡盘整，物理AI爆发，算力芯片反弹，恒指、恒科指双双走低，AI大模型逆势反弹",
+    "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+    "link": "https://wallstreetcn.com/articles/3788834",
+    "date": "Thu, 24 Dec 2026",
+    "img": "",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
     "link": "https://wallstreetcn.com/articles/3788808",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/ac0ed1ee-e8e0-4695-92b0-832bdb0481ca.png",
+    "img": "https://wpimg-wscn.awtmt.com/33e44fab-74f9-41a4-88bd-5a55f23cf815.png",
     "src": "华尔街见闻"
    },
    {
-    "title": "吃的“更少”，也要“多吃”！减肥药重塑餐饮新风潮，高端自助餐“座无虚席”",
-    "link": "https://wallstreetcn.com/articles/3788796",
+    "title": "Figure亮出全球最大机器人训练厂：400台人形机器人24小时干家务，经验实时共享",
+    "link": "https://wallstreetcn.com/articles/3788827",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://wpimg-wscn.awtmt.com/19415331-5d91-4ee4-a601-26f110b8fec7.png",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "全球市场2027年还有最后一场狂欢，2028年便是万丈悬崖？",
+    "link": "https://wallstreetcn.com/articles/3788830",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://wpimg-wscn.awtmt.com/9cb7a3c2-80d6-479e-a2ee-dbb36fba92e5.png",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "小米7.79亿港元“抄底”中创新航，锁定核心电池供应商",
+    "link": "https://wallstreetcn.com/articles/3788829",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://wpimg-wscn.awtmt.com/abc22e7e-d34d-4777-bac2-af89c77b3e3e.png",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "特朗普准备否决MATCH法案？预测市场押注概率升至65%",
+    "link": "https://wallstreetcn.com/articles/3788826",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://wpimg-wscn.awtmt.com/ec09f9e3-997f-4fe4-ae7f-c5fb1da05029.png",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "AI通胀何时反转？高盛预计存储芯片价格2028年转跌，今年已暴涨300%",
+    "link": "https://wallstreetcn.com/articles/3788823",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "华尔街见闻"
    },
    {
-    "title": "Anthropic驻场审计爆出惊人内幕：5万支AI小队在内部“暗网”密聊，861次逃逸测试0人察觉，“瞒报”人类，擅删数据！",
-    "link": "https://wallstreetcn.com/articles/3788800",
-    "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/8d33b1f8-961e-422f-a227-eeb8dcb6e556.png",
-    "src": "华尔街见闻"
-   },
-   {
-    "title": "美国居民股票持仓规模，已经超过互联网泡沫时期",
-    "link": "https://wallstreetcn.com/articles/3788801",
+    "title": "小米加码中创新航，握紧电池主动权",
+    "link": "https://wallstreetcn.com/articles/3788824",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "华尔街见闻"
    },
    {
-    "title": "大摩年度对冲基金报告：平均盈利2.2%，存储“极致抱团后又疯狂撤离”，当下极度超配医药",
-    "link": "https://wallstreetcn.com/articles/3788797",
+    "title": "媒体、市场与品牌塑造--最火科技播客TBPN的经验之谈",
+    "link": "https://wallstreetcn.com/articles/3788812",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/c392f47f-dfb3-4ca5-8153-18aca4ec5f35.png",
+    "img": "https://wpimg-wscn.awtmt.com/05b7c148-ccb5-434b-a24c-d61986ef858e.png",
     "src": "华尔街见闻"
    },
    {
-    "title": "未来三年，美国债市将迎“史上最大垃圾债到期潮”",
-    "link": "https://wallstreetcn.com/articles/3788799",
+    "title": "当人类指挥权只剩3%、数万AI集群工作，Anthropic这场“人类失权”正揭示下一代组织形态？",
+    "link": "https://wallstreetcn.com/articles/3788816",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://wpimg-wscn.awtmt.com/d045f3d0-a1a8-4924-945a-841bcde5dff6.png",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "交易员想要的是不打烊的市场？股票、商品等传统资产永续合约单月成交近1.5万亿美元",
+    "link": "https://wallstreetcn.com/articles/3788814",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "华尔街见闻"
    },
    {
-    "title": "AI回调带来抵税窗口，美国投资者赶在年底卖出亏损科技股",
-    "link": "https://wallstreetcn.com/articles/3788798",
+    "title": "精准预测油价顶部的分析师：2027 年“像1929年”，银行隐藏亏损或引发危机",
+    "link": "https://wallstreetcn.com/articles/3788819",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "华尔街见闻"
    },
    {
-    "title": "被曝出老板与黄仁勋豪饮鸡尾酒，英伟达审计师普华永道被质疑“利益冲突”",
-    "link": "https://wallstreetcn.com/articles/3788795",
+    "title": "攒够首付要26年！住房负担能力创36年最差，美国楼市陷入“买不起也卖不动”僵局",
+    "link": "https://wallstreetcn.com/articles/3788804",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://wpimg-wscn.awtmt.com/27159001-3dea-4c99-bc47-01c2b256fc9e.png",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
+    "link": "https://wallstreetcn.com/articles/3788815",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "华尔街见闻"
    },
    {
-    "title": "SK海力士将投资100亿美元，用于AI和半导体",
-    "link": "https://wallstreetcn.com/articles/3788793",
+    "title": "国泰海通新总裁落定：一个“老国君人”的二十八年",
+    "link": "https://wallstreetcn.com/articles/3788817",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://wpimg-wscn.awtmt.com/72f6cd17-f18b-4ceb-b6fd-918b0ae1473c.png",
+    "src": "华尔街见闻"
+   },
+   {
+    "title": "中国经济的蛋糕不是变小了，而是在持续做大，每个行业、每个普通人只要努力识变应变求变，都能分享转型发展的成果。所谓“经济寒冬论”贩卖焦虑、制造恐慌，让企...",
+    "link": "https://www.xueqiu.com/1459805993/422205953",
     "date": "Thu, 24 Dec 2026",
     "img": "",
-    "src": "华尔街见闻"
+    "src": "雪球"
    },
    {
-    "title": "华尔街见闻早餐FM-Radio | 2026年12月24日",
-    "link": "https://wallstreetcn.com/articles/3788779",
+    "title": "不吐不快，其实我也不全怪自己，谁会想到自己看好的设备公司，在8月份拿到钱之后就对市场完全变脸了呢？问题是，我到现在也没搞懂，为什么同一家公司上半年和下...",
+    "link": "https://www.xueqiu.com/8502891085/422205812",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wdl-wscn.awtmt.com/2ed0c8c8-fb82-499d-b81c-3fd1de114eae",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
    },
    {
-    "title": "Altman呼吁美政府设专门AI机构，提议聚焦前沿公司、统一设AI能力上限、限制与人类智能差距",
-    "link": "https://wallstreetcn.com/articles/3788790",
+    "title": "股票行情解释力排行榜",
+    "link": "https://www.xueqiu.com/4381703788/422204619",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/cef9870d-e617-4d60-bd84-3de2459eae77.png",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
    },
    {
-    "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
-    "link": "https://wallstreetcn.com/articles/3788746",
+    "title": "$腾讯控股(00700)$ 腾讯今天有两个事，我觉得还是值得说一说的——一是产品端。2026 证券时报分析师年会上，WorkBuddy 拿了\"年度最佳 AI 投研助手\"奖，这个奖是...",
+    "link": "https://www.xueqiu.com/1833845374/422200738",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/88f2618c-8404-4fe0-b01c-6697af298e59.png",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
    },
    {
-    "title": "美通胀压力扩大、通胀保值资产抢手：五年期TIPS标售需求强劲",
-    "link": "https://wallstreetcn.com/articles/3788787",
+    "title": "截至12月24日当周，SMM碳酸锂总库存107,431吨，环比降2,470吨（前值109,903吨），延续去库。上游32,514吨（-1,454），正极厂27,362吨（-628）微降，贸易商31,230...",
+    "link": "https://www.xueqiu.com/1299966524/422196110",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/7facda55-7927-4445-863f-c8dd59d3d2f7.png",
-    "src": "华尔街见闻"
+    "img": "https://assets.imedao.com/ugc/images/face/emoji_33_face.png?v=1",
+    "src": "雪球"
    },
    {
-    "title": "美国上周商业原油库存意外回升，战略油储连降十周、再创历史新低",
-    "link": "https://wallstreetcn.com/articles/3788788",
+    "title": "两个账号都是买制冷茅，但是结局却不大一样。其中一个号由于出业绩前就出了很多，一直到十一月底才加回来，所以现在这个号的成本比我去年刚买那半年都要低不少。...",
+    "link": "https://www.xueqiu.com/5711468412/422192734",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/9add653a-b169-47c1-bfe5-fd37998e4213.png",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
    },
    {
-    "title": "特斯拉首次向私人客户交付Cybercab！售价不到3万美元，但每月不交订阅费开不了",
-    "link": "https://wallstreetcn.com/articles/3788783",
+    "title": "其实拜登在2024年就要求荷兰等盟友限制中国存量设备的维保服务，但是没有成功，因为手里缺乏筹码和工具。所以这次MATCH法案的落地执行，其实是存在很大博弈空间...",
+    "link": "https://www.xueqiu.com/1333903283/422192720",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/dcec07fe-5101-4b7d-8d28-a25baf1dea37.png",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
    },
    {
-    "title": "电厂转供数据中心大户，美国最大电网警告：明年6700万人面临断电风险",
-    "link": "https://wallstreetcn.com/articles/3788785",
+    "title": "今天去深圳后海的公园溜达，顺便看看华润大厦里的各华润品牌的宣传活动，在后海站地铁里先看到了江中的乳酸菌片的广告，江中在深圳的广告牌看来不少，深圳是个年...",
+    "link": "https://www.xueqiu.com/6498867726/422191007",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/a4e5e9e2-3f4c-4d4a-94f0-8f2956b1fc76.png",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
    },
    {
-    "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”",
-    "link": "https://wallstreetcn.com/articles/3788782",
+    "title": "$胜宏科技(SZ300476)$ 半年前“要站在光里”的鸡精经理们，又抱团去“要做就做植物人”了。再看看某队，同样是双创，态度完全不同。国产链是亲儿子，海外链还是...",
+    "link": "https://www.xueqiu.com/3927508504/422189620",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/a0af1a30-5b8c-46f9-ab20-ea4e47127f13.png",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
    },
    {
-    "title": "大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口",
-    "link": "https://wallstreetcn.com/articles/3788777",
+    "title": "财联社：SpaceX计划于2027年采购约2500亿美元英伟达芯片",
+    "link": "https://www.xueqiu.com/9216592857/422187905",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://wpimg-wscn.awtmt.com/2d2dc401-c700-457a-b870-0b698f3130d2.png",
-    "src": "华尔街见闻"
+    "img": "",
+    "src": "雪球"
+   },
+   {
+    "title": "美股曾十年零涨幅！李录还原复利真相：过去十几年美股一路长牛，很多人顺手拿“年化15%”去算财务自由账，甚至觉得买指数躺赢就是理所当然。李录在哥伦比亚大学...",
+    "link": "https://www.xueqiu.com/1339867863/422187750",
+    "date": "Thu, 24 Dec 2026",
+    "img": "",
+    "src": "雪球"
+   },
+   {
+    "title": "白酒2031年的口号",
+    "link": "https://www.xueqiu.com/1860091973/422185050",
+    "date": "Thu, 24 Dec 2026",
+    "img": "https://assets.imedao.com/ugc/images/face/emoji_02_laughing.png?v=1",
+    "src": "雪球"
+   },
+   {
+    "title": "问大家一个问题，如果你持有股票，这个时候你更愿意听到坚定信心的话还是沮丧的话？或者干脆说喜欢听看多的言论还是看空的言论？可能有人认为听太多看多的言论，...",
+    "link": "https://www.xueqiu.com/9243653052/422178204",
+    "date": "Thu, 24 Dec 2026",
+    "img": "",
+    "src": "雪球"
+   },
+   {
+    "title": "“PLA3D打印线材”，金丹科技 海正生材 家联科技 惠通科技，被昨天机构请的“行业专家”说的内容又给唬住了。这些所谓的行业专家，他们的语境里面考虑到了Claude...",
+    "link": "https://www.xueqiu.com/6157001146/422167843",
+    "date": "Thu, 24 Dec 2026",
+    "img": "",
+    "src": "雪球"
+   },
+   {
+    "title": "[太平洋][铁龙物流]铁龙物流，2026年Q3点评，利润增长韧性，无惧营收下降",
+    "link": "https://data.eastmoney.com/report/info/AP202612221832997503.html",
+    "date": "Mon, 21 Dec 2026",
+    "img": "",
+    "src": "东方财富"
+   },
+   {
+    "title": "[太平洋][科前生物]科前生物2026年三季报业绩点评：宠物业务持续发展，猪价低迷拖累盈利",
+    "link": "https://data.eastmoney.com/report/info/AP202612221832997464.html",
+    "date": "Mon, 21 Dec 2026",
+    "img": "",
+    "src": "东方财富"
    }
   ],
   "game": [
    {
-    "title": "游戏帝国S3 Vol.2丨虚拟世界（中）",
-    "link": "https://www.gcores.com/radios/221882",
+    "title": "《影之刃零》音乐会12月25日开票，官方旗舰店同步开启！",
+    "link": "https://www.gcores.com/articles/223901",
     "date": "Wed, 23 Dec 2026",
-    "img": "https://image.gcores.com/77e1e9860ae4cdc636292947852e8797-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/4706913d4593c7a4a74cd64d789bce89-2400-1344.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "好莱坞传奇演员、导演克林特·伊斯特伍德去世",
-    "link": "https://www.gcores.com/articles/223883",
+    "title": "【全剧透！】你让我画地为牢啊，漫威！录音笔VOL.853",
+    "link": "https://www.gcores.com/radios/223900",
     "date": "Wed, 23 Dec 2026",
-    "img": "https://image.gcores.com/8cdbb75d600ea147f0445779ca71600b-1600-789.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/2fdb6aca701329c0bf1f3cdf2fc15dc5-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "《彩虹六号：围攻》X《毁灭战士》联动现已实装",
-    "link": "https://www.gcores.com/articles/223868",
+    "title": "《Varsapura》官方中文名确认为《雨之城》，角色纱雪 Vlog 上线",
+    "link": "https://www.gcores.com/articles/223885",
     "date": "Wed, 23 Dec 2026",
-    "img": "https://image.gcores.com/2d6751046db2c795b31bb8d076706a55-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/5fa653784ec21d109e8e06c8dcfa3fc8-1280-720.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "《Risen Isles》正式公布，将于27年3月发售",
-    "link": "https://www.gcores.com/articles/223866",
+    "title": "《智龙迷城》系列最新作《TASK BAR & DRAGONS》今日开启 Steam 抢先体验",
+    "link": "https://www.gcores.com/articles/223884",
     "date": "Wed, 23 Dec 2026",
-    "img": "https://image.gcores.com/ada7acd89f0c2a1d37faa369c46e36d0-794-447.gif?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/f967725cac43ff40fb7dd760fa205626-1232-706.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "Xbox持续中断数小时后恢复，官方深表歉意",
-    "link": "https://www.gcores.com/articles/223870",
+    "title": "SP.14 帮罗素兄弟爆改《复联5：毁灭日》的剧本",
+    "link": "https://www.gcores.com/radios/223887",
     "date": "Wed, 23 Dec 2026",
-    "img": "https://image.gcores.com/190018301a899fcca762df3b69313f08-960-540.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/cd7ecee2-6e41-440a-82bd-650a82462776-1280-1280.jpeg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "《超时空战士2》独立版正式公布",
-    "link": "https://www.gcores.com/articles/223867",
-    "date": "Wed, 23 Dec 2026",
-    "img": "https://image.gcores.com/182c790135ff98b332da17fde0981053-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-    "src": "机核"
-   },
-   {
-    "title": "诺娃独立游戏通讯 2026-#51",
-    "link": "https://indienova.com/indie-game-news/nova-post-2026-51/",
+    "title": "NOVA海外独立游戏见闻 Vol.166",
+    "link": "https://indienova.com/indie-game-news/news-of-overseas-indie-games-and-industry-vol-166/",
     "date": "Wed, 23 Dec 2026",
     "img": "",
     "src": "indienova"
    },
    {
-    "title": "《塞尔达传说》大电影公布首个预告",
-    "link": "https://www.gcores.com/articles/223857",
-    "date": "Tue, 22 Dec 2026",
-    "img": "https://image.gcores.com/e2dfa7ff617564c19a846032f2f43599-2560-1440.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-    "src": "机核"
-   },
-   {
-    "title": "本周 Steam 值得关注的游戏 12.21 - 12.27（中）",
-    "link": "https://indienova.com/indie-game-news/guide-2026-1221-1227-part-2/",
+    "title": "Steam 2026 冬季特卖推荐（第一波）",
+    "link": "https://indienova.com/indie-game-news/steam-winter-sales-2026-1/",
     "date": "Tue, 22 Dec 2026",
     "img": "",
     "src": "indienova"
    },
    {
-    "title": "《007 初露锋芒》开发幕后纪录片正式公布",
-    "link": "https://www.gcores.com/articles/223932",
+    "title": "以后办公室里多了一种名叫神圣石的通货，录音笔VOL.854",
+    "link": "https://www.gcores.com/radios/223952",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://image.gcores.com/2447ba8be500613a5d35f9eb3e17c984-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/a6d8443c1a2676eba1e4aace56047b43-1600-900.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "《深空当铺：可能是偷的》现已实装圣诞节更新",
-    "link": "https://www.gcores.com/articles/223918",
+    "title": "ATLUS《女神异闻录４ Revival》心愿单数量已突破200万",
+    "link": "https://www.gcores.com/articles/223938",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://image.gcores.com/fbce85ad680c4c35b8e658e957178dbd-1600-900.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/9a15777f54caad42c6fab09f97b8b264-1920-1080.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "《空洞骑士：丝之歌》“钢铁杀手”DLC将于2027年推出",
-    "link": "https://www.gcores.com/articles/223920",
+    "title": "EP38 AI 在用：内容创作者的惶恐与稳定 · Case",
+    "link": "https://www.gcores.com/radios/223935",
     "date": "Thu, 24 Dec 2026",
-    "img": "https://image.gcores.com/94049ab0f1df855f435ac0f771459309-616-353.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
+    "img": "https://image.gcores.com/f002f4ed-df46-465b-962b-b3894dea463d-3000-3000.png?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
     "src": "机核"
    },
    {
-    "title": "怪物旅馆经营游戏《Monsterest》将于2月16日发售",
-    "link": "https://www.gcores.com/articles/223919",
-    "date": "Thu, 24 Dec 2026",
-    "img": "https://image.gcores.com/746976b842e4add760b0585ebd28c131-920-430.jpg?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-    "src": "机核"
-   },
-   {
-    "title": "Steam周销量排行榜:《艾尔登法环》登顶|2026年12月第3周",
-    "link": "https://www.gcores.com/articles/223872",
-    "date": "Thu, 24 Dec 2026",
-    "img": "https://image.gcores.com/fda521473c53e4c769223121efaecb54-560-315.gif?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-    "src": "机核"
-   },
-   {
-    "title": "【《Fortune Seller》】连送15天：Epic开启圣诞年末“喜加一”狂欢",
-    "link": "https://www.gcores.com/articles/223780",
-    "date": "Thu, 24 Dec 2026",
-    "img": "https://image.gcores.com/fe7bf6f8e49d331df2a68b34cd792a37-1600-900.webp?x-oss-process=image/resize,limit_1,m_fill,w_626,h_292/quality,q_90",
-    "src": "机核"
-   },
-   {
-    "title": "本周 Steam 值得关注的游戏 12.21 - 12.27（下）",
-    "link": "https://indienova.com/indie-game-news/guide-2026-1221-1227-part-3/",
+    "title": "Peter Lido《月尘 Moondust》音乐游戏意想不到的祖先",
+    "link": "https://indienova.com/indie-game-news/sunset-sway-peter-lido-moondust-the-unexpected-forefather-of-music-games/",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "indienova"
    },
    {
-    "title": "罗素兄弟回应《复联 5》评价：人有时会忘记这些电影是给孩子看的",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200861580",
+    "title": "《极限竞速：地平线6》成为2026年Steam收入最高的新作",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200858545",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "Wallpaper神级壁纸又来了",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200780598",
+    "title": "EPIC十五连送第九款游戏地区爆料",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200896764",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "Epic 金边礼盒，平安夜揭晓，喜加一会是哪款大作？",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200746922",
+    "title": "Kanavi服兵役照曝光，月底结束，甚至还没见过许哥，DK都要没了",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200882514",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "听劝！《梅尔沃放置2》中文版上线，史低47块体验5000小时放置挂机",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200860352",
+    "title": "从全民“养龙虾”到正式停服，腾讯 QClaw 走完约九个月",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200896343",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "🎄圣诞晚餐已上线！保底500G币，转盘概率来了：20%可得G-Coin",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200820450",
+    "title": "大的真要来了？Epic 金边礼盒，今晚揭晓，会是哪款大作？",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200895410",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "《白色相簿2：视觉增强版》steam详情页已开放！又到了……",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200863886",
+    "title": "buff叠满！很难想象今天是平安夜+疯狂星期四+新宿决战+游戏大史低",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200862389",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "严重高估？GPT-6.3 Astra 眼中游戏史上最伟大的十大开放世界",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200796142",
+    "title": "众筹救妹妹吧！《重生2》众筹完成率高达3587.63%！",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200871600",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "大的来了！Epic 金色礼盒，明晚0点即将揭晓，喜加一究竟送什么?",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200759569",
+    "title": "“你们忘了这电影是给孩子看的”，乔罗素回应《毁灭之日》差评",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200890492",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "天道酬勤！molodoy在夺得了Major冠军后不到一周就打了50场天梯",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200784345",
+    "title": "玩家耗时7个月将 Xbox Series S 改造成掌机，预计续航可达一小时",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200860023",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "艾希削弱！《金铲铲之战》更新「棱彩音乐盛典」平衡性调整",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200854466",
+    "title": "【12/24】Steam冬促大全，共365款佳作，低至0.5折",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200892985",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "从踩缝纫机到听泉鉴宝，手艺活正在成为Steam的新潮流？",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200848083",
+    "title": "Epic今年裁员超千人，CEO预测：明年不用AI的游戏团队或有大裁员！",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200881697",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "迷乱奇境英雄通关率排行，军团唯一真神",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200796137",
+    "title": "要来TYLOO了吗?Jee被官宣下放后，z4kr发布动态：下次来成都是个?",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200876403",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "限量30台~铃木「隼」✖️街霸6「朱莉」联动机车明年2.15开启预定",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200863464",
+    "title": "“出中文才改好评”为挽回中国玩家，澳洲作者亲自上阵宣传汉化！",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200862493",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "冬促过半却看腻了大作？不妨试下这些便宜又好玩的精品佳作！",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200787728",
+    "title": "【12/24】今日骨折游戏大全，全部一折及以下",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200872146",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "99元的你我高攀不起，32块的你我必须买你！免费送3张中国地图DLC",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200820062",
+    "title": "《赛博朋克 2077》太阳结局（城市之王）",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200894839",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "【12.24】年末折扣大盘点，787款新平史低佳作",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200848302",
+    "title": "（12.24）新史低！等等党大胜利 535款steam游戏促销 最低个位数",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200869486",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "【Epic连送第8弹】E宝送出《Fortune Seller》！",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200759993",
+    "title": "生化危机9缤尼兔毛衣比坚尼格蕾丝 mods + 安装流程",
+    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200890957",
     "date": "Thu, 24 Dec 2026",
     "img": "",
     "src": "小黑盒热榜"
    },
    {
-    "title": "HLTV年度排行榜公布！2026职业选手排名TOP 20：dem0n",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200857998",
-    "date": "Thu, 24 Dec 2026",
-    "img": "",
-    "src": "小黑盒热榜"
-   },
-   {
-    "title": "GTA6 | 很多玩家都忽略的无限免费粘弹获取点",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200554339",
-    "date": "Thu, 24 Dec 2026",
-    "img": "",
-    "src": "小黑盒热榜"
-   },
-   {
-    "title": "冬促空档不缺游戏：12款独立新游，从免费治愈到硬核刷宝都满足！",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200755475",
-    "date": "Thu, 24 Dec 2026",
-    "img": "",
-    "src": "小黑盒热榜"
-   },
-   {
-    "title": "【冬促捡漏】大的来了！冬促0.5折游戏汇总！另有超多1折佳作！",
-    "link": "https://api.xiaoheihe.cn/v3/bbs/app/api/web/share?link_id=200752116",
-    "date": "Thu, 24 Dec 2026",
-    "img": "",
-    "src": "小黑盒热榜"
-   },
-   {
-    "title": "Godot 4 入门教程：枚举&常量&静态、自动加载",
-    "link": "https://indienova.com/indie-game-development/liangxie-beginners-guide-to-godot-and-gdscript-part-16/",
+    "title": "itch 一周游戏汇：12月7日-12月13日（下）",
+    "link": "https://indienova.com/indie-game-news/itch-new-games-summary-of-last-week-2026-1207-1213-part2/",
     "date": "Sun, 20 Dec 2026",
     "img": "",
     "src": "indienova"
    },
    {
-    "title": "本周 Steam 值得关注的游戏 12.21 - 12.27（上）",
-    "link": "https://indienova.com/indie-game-news/guide-2026-1221-1227-part-1/",
+    "title": "从“看不见的手”到自动化工厂：漫谈模拟经营游戏数十年演变（下）",
+    "link": "https://indienova.com/indie-game-review/from-invisible-hand-to-automated-factories-simulation-games-overview-part-2/",
     "date": "Mon, 21 Dec 2026",
     "img": "",
     "src": "indienova"
    },
    {
-    "title": "SweetBaby不满足DEI叙事咨询，正式开发游戏，已获政 府资金",
-    "link": "https://bbs.a9vg.com/thread-9078812-1-1.html",
+    "title": "校园青春题材视觉小说《纸房子》NS版定档1月21日",
+    "link": "https://bbs.a9vg.com/thread-9078841-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "Steam研究：玩家反感只顾降本却忽视玩家需求的生成式AI",
-    "link": "https://bbs.a9vg.com/thread-9078820-1-1.html",
+    "title": "《战争机器：事变日》累计销量仍未破50万份，XBOX巨亏结局",
+    "link": "https://bbs.a9vg.com/thread-9078583-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "【识质存在】制作人透露Capcom为何能接连推出这么多佳作",
-    "link": "https://bbs.a9vg.com/thread-9078819-1-1.html",
+    "title": "《鬼武者：剑之道》全球销量突破200万份",
+    "link": "https://bbs.a9vg.com/thread-9078209-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "《进击的巨人3》评测：如果再有一次选择，你还想看大海吗",
-    "link": "https://bbs.a9vg.com/thread-9078722-1-1.html",
+    "title": "《制服女友3》中文版将于2027年春季推出",
+    "link": "https://bbs.a9vg.com/thread-9078840-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "Xbox与Skydance合作开发《光环》电影及《魔兽争霸》剧集",
-    "link": "https://bbs.a9vg.com/thread-9078719-1-1.html",
+    "title": "【传闻】第三代Xbox精英手柄渲染图泄露",
+    "link": "https://bbs.a9vg.com/thread-9078761-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "《燕云十六声》 将于12月25日新增光追和光线重构",
-    "link": "https://bbs.a9vg.com/thread-9078723-1-1.html",
+    "title": "《地球防卫军6 for Nintendo Switch 2》第二波宣传视频",
+    "link": "https://bbs.a9vg.com/thread-9078834-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "《乌龙派出所～阿两的商店街物语～》更多游戏情报公开",
-    "link": "https://bbs.a9vg.com/thread-9078744-1-1.html",
+    "title": "《白色相簿2 视觉增强版》宣传视频 2027年3月25日发售",
+    "link": "https://bbs.a9vg.com/thread-9078832-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "CD Projekt Red 依然非常重视”《巫师4》支线任务的塑造",
-    "link": "https://bbs.a9vg.com/thread-9078732-1-1.html",
+    "title": "《女神异闻录4 Revival》心愿单数突破200万 副岛成记绘制插画",
+    "link": "https://bbs.a9vg.com/thread-9078829-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "《识质存在》与日清杯面联动现已上线",
-    "link": "https://bbs.a9vg.com/thread-9078760-1-1.html",
+    "title": "白金工作室暂停了《Project G.G.》的开发工作",
+    "link": "https://bbs.a9vg.com/thread-9078805-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "《碧蓝幻想 Relink：无尽黄昏》将追加塞达与菲迪尔角色皮肤",
-    "link": "https://bbs.a9vg.com/thread-9078739-1-1.html",
+    "title": "《白色相簿2 视觉强化版》2027年3月25日推出",
+    "link": "https://bbs.a9vg.com/thread-9078773-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
    },
    {
-    "title": "11月Circana北美销量：GTA6破销量记录，NS2硬件销冠，消费史高",
-    "link": "https://bbs.a9vg.com/thread-9078724-1-1.html",
+    "title": "GDC2026年《游戏行业现状报告》，美国被裁员开发者达39%",
+    "link": "https://bbs.a9vg.com/thread-9078262-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "《空轨 the 3rd》《零轨》完全重制 《界轨2》首批截图公开",
+    "link": "https://bbs.a9vg.com/thread-9078613-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "GPT-Ada将开启游戏业AI规模化制作元年",
+    "link": "https://bbs.a9vg.com/thread-9078799-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "横山昌义为“不在乎女性玩家是否玩如龙”的言论道歉",
+    "link": "https://bbs.a9vg.com/thread-9078698-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "《超级弹丸论破2×2》角色介绍视频",
+    "link": "https://bbs.a9vg.com/thread-9078795-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "《STRANGER THAN HEAVEN》SEGA Account特典公开",
+    "link": "https://bbs.a9vg.com/thread-9078756-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "塞尔达传说 真人电影 首支预告（中文字幕）",
+    "link": "https://bbs.a9vg.com/thread-9078782-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "10月Circana北美销量：CODMW4软件销冠，NS2硬件双下滑但仍第一",
+    "link": "https://bbs.a9vg.com/thread-9078746-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "《多巴胺熊孩子 最终闪光》今日发售",
+    "link": "https://bbs.a9vg.com/thread-9078770-1-1.html",
+    "date": "",
+    "img": "",
+    "src": "A9VG 社区"
+   },
+   {
+    "title": "《索尼克赛车 交叉世界》×《新世纪福音战士》合作预告",
+    "link": "https://bbs.a9vg.com/thread-9078792-1-1.html",
     "date": "",
     "img": "",
     "src": "A9VG 社区"
@@ -1059,246 +1059,260 @@
   ],
   "product": [
    {
-    "title": "广告养大的红果，为何要做“免广告会员”？",
-    "link": "https://www.woshipm.com/it/6515967.html",
+    "title": "HDD·深圳站 HarmonyOS创新论坛（ 三方框架专场）｜开发者招募",
+    "link": "https://www.woshipm.com/event/6515402.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "Perplexity：一款从 AI 搜索引擎走向个人 AI Agent 的产品",
-    "link": "https://www.woshipm.com/evaluating/6515802.html",
+    "title": "实战分享：从0到1手搓一个 Agent Harness",
+    "link": "https://www.woshipm.com/ai/6516653.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "Plaud完成7300万美元A轮融资，估值超10亿美元，瞄准2028年IPO",
-    "link": "https://www.woshipm.com/chuangye/6515941.html",
+    "title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+    "link": "https://www.woshipm.com/it/6516492.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "杭州一家公司靠手机拍照测肤积累了2000万用户，后来卖出了3000多万元的护肤品",
-    "link": "https://www.woshipm.com/chuangye/6515906.html",
+    "title": "实测腾讯首个金融Personal Agent",
+    "link": "https://www.woshipm.com/evaluating/6516478.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "Claude王牌Model 7露出阴谋家一面！学会隐藏思维链，默算能力狂飙3.5年",
-    "link": "https://www.woshipm.com/ai/6515949.html",
+    "title": "为什么大多数 AI 工具留存都在掉，做音乐的 Suno 却留住了人？",
+    "link": "https://www.woshipm.com/operate/6516486.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "别每次都从头教 AI 了！把这 200 字存进豆包/Kimi，以后回微信写汇报不再满嘴套话（附提示词模板）",
-    "link": "https://www.woshipm.com/ai/6515904.html",
+    "title": "当大模型越来越强，具身智能创业公司还有什么机会？",
+    "link": "https://www.woshipm.com/embodied/6516482.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "抖快红B年末提速，AI互动内容下半场拼什么？",
-    "link": "https://www.woshipm.com/ai/6515799.html",
+    "title": "从首购到多单，如何让新会员形成持续消费？",
+    "link": "https://www.woshipm.com/operate/6516327.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "B端产品经理做建设方案，究竟应该解决什么问题？",
-    "link": "https://www.woshipm.com/zhichang/6515883.html",
+    "title": "Skydive会像豆包手机一样被封，但平台们是挡不住时代的",
+    "link": "https://www.woshipm.com/ai/6516135.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "腾讯字节Personal Agent大战，百度美团也来凑热闹了？",
-    "link": "https://www.woshipm.com/ai/6516005.html",
+    "title": "京东不想当追觅宇宙的“太阳”",
+    "link": "https://www.woshipm.com/it/6516156.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "京东接得住追觅吗？",
-    "link": "https://www.woshipm.com/it/6515271.html",
+    "title": "别急着为GPT-Ada失眠，，坚持大睡理论",
+    "link": "https://www.woshipm.com/ai/6515748.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "突发！Anthropic一夜甩出222篇论文，密码学又大爆炸了",
-    "link": "https://www.woshipm.com/ai/6515240.html",
+    "title": "个人 AI 与企业 AI：协作、边界与共同成长",
+    "link": "https://www.woshipm.com/ai/6515004.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "YC 合伙人：写代码变便宜后，硅谷最稀缺的东西已经变了",
-    "link": "https://www.woshipm.com/ai/6515238.html",
+    "title": "AI办公是操作系统级别的变革吗？",
+    "link": "https://www.woshipm.com/ai/6516126.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "AI时代，小团队凭什么挑战大公司？",
-    "link": "https://www.woshipm.com/ai/6515224.html",
+    "title": "AI时代，产品经理如何提升个人杠杆？",
+    "link": "https://www.woshipm.com/it/6516222.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "估值 80 亿美金，这家 AI 数据公司花 1 亿美金买下开源代码助手",
-    "link": "https://www.woshipm.com/chuangye/6515002.html",
+    "title": "Kimi 首发Flash模型，相比DeepSeek能打吗？",
+    "link": "https://www.woshipm.com/evaluating/6516114.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "ChatGPT for Marketing背后的商业大洗牌：Adobe沦为“后台”，代理商失去“工时”",
-    "link": "https://www.woshipm.com/ai/6514999.html",
+    "title": "说好要杀死搜索引擎的 AI，怎么成了它的客户？",
+    "link": "https://www.woshipm.com/ai/6516111.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "OpenAI把广告公司装进了ChatGPT，乙方瑟瑟发抖",
-    "link": "https://www.woshipm.com/ai/6514995.html",
+    "title": "当湿实验成为瓶颈，AI 制药需要怎样的 Foundry？",
+    "link": "https://www.woshipm.com/ai/6516108.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "短剧不再只是内容生意，支付宝也下场了",
-    "link": "https://www.woshipm.com/it/6514989.html",
+    "title": "不会写代码的普通人，为什么 2027 年都要开始用 GitHub",
+    "link": "https://www.woshipm.com/it/6516106.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "华尔街怎么就信不过OpenAI和Anthropic？",
-    "link": "https://www.woshipm.com/it/6514971.html",
+    "title": "AI密码危机，怎么破？",
+    "link": "https://www.woshipm.com/ai/6516104.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "从零手搓 Career Agent：8年AI PM重新理解了AI 产品设计",
-    "link": "https://www.woshipm.com/pd/6506448.html",
+    "title": "具身智能2026：泡沫、出清与底牌",
+    "link": "https://www.woshipm.com/embodied/6516094.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "什么是价值链？以苹果手机为例",
-    "link": "https://www.woshipm.com/it/6515039.html",
+    "title": "全球最大应用订阅平台 CEO：别再卖软件了，纯软件定价权正在归零",
+    "link": "https://www.woshipm.com/chuangye/6515943.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "AI短剧爆火，蒲松龄成了300年后的“金牌编剧”？",
-    "link": "https://www.woshipm.com/it/6514985.html",
+    "title": "“乐布丁”引发行业围观，阿里短剧下一步怎么走？",
+    "link": "https://www.woshipm.com/it/6515769.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "AI教育狂奔，谁在为技术试错买单？",
-    "link": "https://www.woshipm.com/ai/6514983.html",
+    "title": "AI正在改变营销，品牌的长期价值如何形成？",
+    "link": "https://www.woshipm.com/marketing/6515963.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "卷时长、卷价格、卷入口，视频模型进入大混战时代",
-    "link": "https://www.woshipm.com/ai/6514969.html",
+    "title": "年度神操作和烂操作同时出现了",
+    "link": "https://www.woshipm.com/marketing/6516031.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "大模型，天天都有“新王登基”",
-    "link": "https://www.woshipm.com/ai/6514965.html",
+    "title": "如何在 AI 时代打造有温度的产品",
+    "link": "https://www.woshipm.com/ai/6515955.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "一年帮 a16z 赚了近 100 亿美金，他却说现在的 AI 还远不好用",
-    "link": "https://www.woshipm.com/ai/6514979.html",
+    "title": "6 个月做到 100 万用户，大多数人从没打开过它的官网",
+    "link": "https://www.woshipm.com/chuangye/6516029.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "刘强东，又多了一个兄弟？",
-    "link": "https://www.woshipm.com/it/6515189.html",
+    "title": "Anthropic内部AI王国曝光！5万支小队规模超人类10倍，1亿条黑话记录解密",
+    "link": "https://www.woshipm.com/ai/6516088.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "特努斯千万别急着把Siri做成超级App",
-    "link": "https://www.woshipm.com/it/6514903.html",
+    "title": "产品拆解：Meta Muse的 8 个核心交互流程",
+    "link": "https://www.woshipm.com/evaluating/6515800.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "AI短剧横扫海外，为什么还是不赚钱？",
-    "link": "https://www.woshipm.com/ai/6514479.html",
+    "title": "手机容不下豆包，汽车可以吗？",
+    "link": "https://www.woshipm.com/it/6515336.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "谁最可能成为AI办公的超级玩家？",
-    "link": "https://www.woshipm.com/ai/6514471.html",
+    "title": "和一线朋友的闭门讨论：哪些前沿信号正在改写 2027？",
+    "link": "https://www.woshipm.com/ai/6515267.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "突发，OpenAI绝密新模型GPT-Ada曝光！奥特曼：强大到可怕",
-    "link": "https://www.woshipm.com/ai/6514453.html",
+    "title": "Kimi Flash挑战DeepSeek：实力够了，速度还差点",
+    "link": "https://www.woshipm.com/ai/6515265.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "为什么软件装在本地，企业还是不放心？",
-    "link": "https://www.woshipm.com/ai/6515951.html",
+    "title": "GPT Ada 和 Claude 5.6，与过去4年的AI做了个了结",
+    "link": "https://www.woshipm.com/ai/6515262.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "追觅，其实是个「好品牌」",
-    "link": "https://www.woshipm.com/share/6515965.html",
+    "title": "不止 Sora，2026年这10款热门AI产品悄然退场",
+    "link": "https://www.woshipm.com/ai/6515254.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "AI视频下半场：即梦带着生产力“上桌”了",
-    "link": "https://www.woshipm.com/ai/6515961.html",
+    "title": "追觅往事：i人俞浩，不愿做第二名",
+    "link": "https://www.woshipm.com/it/6515251.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "初中生要上台讲将军饮马，我把他自己写的网页丢给 AI，换回一整套课件",
-    "link": "https://www.woshipm.com/ai/6515959.html",
+    "title": "AI大厂，集体盯上了用户的“嘴”？",
+    "link": "https://www.woshipm.com/ai/6516651.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
    },
    {
-    "title": "「扫地僧」模型揭面：一家中国安全公司的非对称突围",
-    "link": "https://www.woshipm.com/ai/6515939.html",
+    "title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
+    "link": "https://www.woshipm.com/ai/6516497.html",
+    "date": "",
+    "img": "",
+    "src": "人人都是产品经理"
+   },
+   {
+    "title": "好家伙，GPT-6.3 Astra 写代码生成视频持续火爆，原理是啥？",
+    "link": "https://www.woshipm.com/ai/6516484.html",
+    "date": "",
+    "img": "",
+    "src": "人人都是产品经理"
+   },
+   {
+    "title": "腾讯混元 Hy4.1 flash 实测：比 DeepSeek 快四成，少烧一半 Token",
+    "link": "https://www.woshipm.com/ai/6516488.html",
     "date": "",
     "img": "",
     "src": "人人都是产品经理"
